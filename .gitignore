@@ -1,0 +1,12 @@
+﻿.next/
+node_modules/
+out/
+.pnpm-home/
+_github_upload/
+
+*.log
+server-*.log
+
+.env
+.env.*
+!.env.example
