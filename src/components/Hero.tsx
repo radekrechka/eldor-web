@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { ArrowRight, Zap } from "lucide-react";
 import { Benefits } from "./Benefits";
+import { assetPath } from "@/lib/asset-path";
 
 export function Hero() {
   return (
@@ -18,7 +19,7 @@ export function Hero() {
           </div>
         </div>
         <div className="relative min-h-[330px] overflow-hidden rounded-md border border-white/10 shadow-2xl shadow-black/40 lg:min-h-[460px]">
-          <Image src="/images/hero-electrician.png" alt="Elektroinstalační materiál a kabely ve skladu" fill className="object-cover" priority />
+          <Image src={assetPath("/images/hero-electrician.png")} alt="Elektroinstalační materiál a kabely ve skladu" fill className="object-cover" priority />
           <div className="absolute inset-0 bg-gradient-to-r from-[#020617]/55 via-transparent to-transparent" />
         </div>
       </div>
