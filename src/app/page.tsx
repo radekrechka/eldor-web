@@ -1,4 +1,4 @@
-﻿import { About } from "@/components/About";
+import { About } from "@/components/About";
 import { ClosurePopup } from "@/components/ClosurePopup";
 import { ConstructionSupply } from "@/components/ConstructionSupply";
 import { Contact } from "@/components/Contact";
