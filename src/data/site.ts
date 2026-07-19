@@ -5,8 +5,8 @@ export const contact = {
   cityShort: "Dobříš, Hostomická 1975",
   phone: "+420 732 678 551",
   email: "eldor@eldor.cz",
-  hoursShort: "Po-Pá 7:00-16:00, So 9:00-12:00",
-  hours: ["Po-Pá 7:00-16:00", "So 9:00-12:00", "Ne zavřeno"],
+  hoursShort: "Po-Pá 7:30-16:00, So 9:00-12:00",
+  hours: ["Po-Pá 7:30-16:00", "So 9:00-12:00", "Ne zavřeno"],
   mapsUrl: "https://www.google.com/maps/search/?api=1&query=Hostomick%C3%A1%201975%2C%20263%2001%20Dob%C5%99%C3%AD%C5%A1",
 };
 
