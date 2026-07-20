@@ -11,11 +11,11 @@ export const contact = {
 };
 
 export const navItems = [
-  { label: "Sortiment", href: "#sortiment" },
-  { label: "Pro stavby", href: "#pro-stavby" },
-  { label: "Aktuální nabídka", href: "#aktualni-nabidka" },
-  { label: "O nás", href: "#o-nas" },
-  { label: "Kontakt", href: "#kontakt" },
+  { label: "Sortiment", href: "/#sortiment" },
+  { label: "Produkty skladem", href: "/produkty/" },
+  { label: "Pro stavby", href: "/#pro-stavby" },
+  { label: "O nás", href: "/#o-nas" },
+  { label: "Kontakt", href: "/#kontakt" },
 ];
 
 export const benefits = [
